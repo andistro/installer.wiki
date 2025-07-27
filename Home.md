@@ -1,4 +1,4 @@
-# Instale distribuições famosas dentro do ambiente Android e sem root.
+**Instale distribuições famosas dentro do ambiente Android e sem root.**
 
 Este é um projeto que permite instalar distribuições Linux, como Ubuntu e Debian em dispositivos Android sem necessidade de root. O sistema é executado dentro do ambiente Termux e utiliza VNC para fornecer uma interface gráfica completa, sem modificar as configurações do Android.
 
