@@ -4,7 +4,7 @@ A primeira etapa mais importante será a de instalar os aplicativos para o funci
 
 Após o Termux ter sido instalado no aparelho e iniciado, agora será a vez de baixar o arquivo que irá fazer o sistema funcionar no celular. Siga os passos abaixo:
 
-1. Digite ou copie e cole o código abaixo no Termux e após, tecle enter (↵) para baixar o arquivo:
+1. Digite ou copie e cole o código abaixo no [Termux](intent://#Intent;package=com.termux;scheme=termux;end) e após, tecle enter (↵) para baixar o arquivo:
 ```bash
 curl -O https://raw.githubusercontent.com/andistro/app/main/andistro > /dev/null 2>&1
 ```
