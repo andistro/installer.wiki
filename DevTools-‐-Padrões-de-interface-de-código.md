@@ -1,7 +1,5 @@
 Apesar de ser uma ferramenta autoexecutável, possui padrões de código que podem ser usadas fora dos instaladores, permitindo que os usuários possam instalar outras distribuições usando os padrões de código aqui presentes para facilitar e agilizar o processo de configuração e instalação.
 
-# Padrões de interface de código
-
 ## Refatoração do `update_progress()`
 Função modular em bash para uma progresso impresso diretamente na tela do terminal, sem uso de caixas de dialogo.
 
