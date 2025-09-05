@@ -24,7 +24,7 @@ h2
 h3
 |    **↳** [** **]()|
 -->
-
+![ForYou](https://img.shields.io/badge/-Criado_com_❤️-gray)
 
 **Instale distribuições famosas dentro do ambiente Android e sem root.**
 
